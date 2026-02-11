@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# IDE specific files
+.recommenders/
+.project
+.classpath
+.settings/
+*.iml
+.idea/
+
+# Generated documentation
+html/
+latex/
+
+# OS specific
+.DS_Store
